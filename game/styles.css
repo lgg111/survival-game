@@ -1,0 +1,28 @@
+/* Ember Isle — page chrome only. The game itself is drawn on the canvas. */
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: #101812;
+  color: #e8e4d8;
+  font: 14px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+#wrap {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 12px;
+}
+#game {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: #1d2b1f;
+  border: 1px solid #3a4a3a;
+  border-radius: 8px;
+  cursor: crosshair;
+}
+#status, #help {
+  margin: 8px 2px 0;
+  color: #b9c4b0;
+}
+#status { font-weight: 600; color: #f5d7a1; }
+#help { font-size: 12px; }
